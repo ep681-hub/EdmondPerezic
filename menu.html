@@ -1,0 +1,223 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu — Pebble & Pour Coffee</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Georgia, serif;
+      background-color: #fdf6ec;
+      color: #3b2a1a;
+    }
+
+    nav {
+      background-color: #3b2a1a;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      color: #f5c97a;
+      font-size: 1.4rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-family: Arial, sans-serif;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #f5c97a;
+    }
+
+    .page-header {
+      background-color: #c47e2b;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .page-header h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .page-header p {
+      font-family: Arial, sans-serif;
+      font-size: 1rem;
+    }
+
+    .menu-section {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 30px;
+    }
+
+    .menu-section h3 {
+      font-size: 1.4rem;
+      color: #c47e2b;
+      border-bottom: 2px solid #c47e2b;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 18px;
+      font-family: Arial, sans-serif;
+    }
+
+    .menu-item-info h4 {
+      font-size: 1rem;
+      color: #3b2a1a;
+      margin-bottom: 4px;
+    }
+
+    .menu-item-info p {
+      font-size: 0.85rem;
+      color: #7a6a5a;
+    }
+
+    .menu-item-price {
+      font-weight: bold;
+      color: #c47e2b;
+      font-size: 1rem;
+      white-space: nowrap;
+      margin-left: 20px;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #e0c9a8;
+      max-width: 800px;
+      margin: 10px auto 0 auto;
+    }
+
+    footer {
+      background-color: #3b2a1a;
+      color: #d4b896;
+      text-align: center;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h1>Pebble & Pour</h1>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <h2>Our Menu</h2>
+    <p>Made fresh daily — coffee, pastries, and more.</p>
+  </div>
+
+  <div class="menu-section">
+    <h3>Espresso Drinks</h3>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Espresso</h4>
+        <p>A single or double shot of our house blend.</p>
+      </div>
+      <span class="menu-item-price">$3.00</span>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Latte</h4>
+        <p>Double espresso with steamed milk. Oat, almond, or whole milk available.</p>
+      </div>
+      <span class="menu-item-price">$5.50</span>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Cappuccino</h4>
+        <p>Double espresso with thick foam. Small and bold.</p>
+      </div>
+      <span class="menu-item-price">$4.75</span>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Honey Lavender Latte</h4>
+        <p>Lavender syrup, honey, and oat milk. A customer favorite.</p>
+      </div>
+      <span class="menu-item-price">$6.50</span>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="menu-section">
+    <h3>Cold Drinks</h3>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Cold Brew</h4>
+        <p>Slow-steeped 18 hours. Smooth and low-acid.</p>
+      </div>
+      <span class="menu-item-price">$5.00</span>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Iced Latte</h4>
+        <p>Two shots of espresso over ice with your choice of milk.</p>
+      </div>
+      <span class="menu-item-price">$5.75</span>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Iced Matcha Latte</h4>
+        <p>Ceremonial-grade matcha with oat milk over ice.</p>
+      </div>
+      <span class="menu-item-price">$6.00</span>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="menu-section">
+    <h3>Baked Goods</h3>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Butter Croissant</h4>
+        <p>Baked fresh every morning. Flaky and buttery.</p>
+      </div>
+      <span class="menu-item-price">$4.50</span>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Banana Walnut Bread</h4>
+        <p>Moist and rich with toasted walnuts.</p>
+      </div>
+      <span class="menu-item-price">$3.50</span>
+    </div>
+    <div class="menu-item">
+      <div class="menu-item-info">
+        <h4>Seasonal Scone</h4>
+        <p>Rotating flavor — ask your barista what's fresh today.</p>
+      </div>
+      <span class="menu-item-price">$3.75</span>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Pebble & Pour Coffee · 142 W Main St, Freehold, NJ 07728</p>
+  </footer>
+
+</body>
+</html>
